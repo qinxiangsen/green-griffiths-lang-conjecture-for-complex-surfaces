@@ -1,4 +1,4 @@
-# Geometric Lang and Entire Curves on Surfaces
+# From Geometric Lang to Strong Green–Griffiths–Lang for Complex Surfaces
 
 **Xiangsen Qin and Yuanhong Tian**
 
