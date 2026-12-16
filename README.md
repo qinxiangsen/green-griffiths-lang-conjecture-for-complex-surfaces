@@ -8,12 +8,13 @@ This manuscript argues that the geometric Lang conjecture implies the strong Gre
 
 ## Manuscript
 
-[Read the compiled PDF (128 pages)](GGL_Complex_Surfaces_R6.pdf) · [Download the LaTeX source](GGL_Complex_Surfaces_R6.tex)
+[Read the compiled PDF (128 pages)](From_Geometric_Lang_to_Strong_Green_Griffiths_Lang_for_Complex_Surfaces.pdf) · [Download the LaTeX source](From_Geometric_Lang_to_Strong_Green_Griffiths_Lang_for_Complex_Surfaces.tex)
 
 ## Build
 
 The bibliography is included in the LaTeX source. To build the PDF with a recent TeX Live or MiKTeX installation:
 
 ```sh
-latexmk -pdf GGL_Complex_Surfaces_R6.tex
+latexmk -pdf From_Geometric_Lang_to_Strong_Green_Griffiths_Lang_for_Complex_Surfaces.tex
 ```
+
