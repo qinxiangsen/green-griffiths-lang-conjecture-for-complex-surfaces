@@ -8,7 +8,7 @@ This manuscript argues that the geometric Lang conjecture implies the strong Gre
 
 ## Manuscript
 
-[Read the compiled PDF (128 pages)](From_Geometric_Lang_to_Strong_Green_Griffiths_Lang_for_Complex_Surfaces.pdf) · [Download the LaTeX source](From_Geometric_Lang_to_Strong_Green_Griffiths_Lang_for_Complex_Surfaces.tex)
+[Read the compiled PDF (130 pages)](From_Geometric_Lang_to_Strong_Green_Griffiths_Lang_for_Complex_Surfaces.pdf) · [Download the LaTeX source](From_Geometric_Lang_to_Strong_Green_Griffiths_Lang_for_Complex_Surfaces.tex)
 
 ## Build
 
